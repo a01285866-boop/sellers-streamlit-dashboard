@@ -63,6 +63,13 @@ as provided for each vendor; it does not recalculate it as total sales divided
 by units sold. This preserves the source measure and avoids redefining it. The
 dashboard formats the measure as currency with two decimal places.
 
+## Region filter
+
+Use the Region selector in the sidebar to choose one or more regions. The
+filtered selection is shared across the dashboard, so the KPI cards, table,
+graphs, and available vendors all update together. If no regions are selected,
+the app shows a message instead of an empty dashboard.
+
 ## Dashboard tabs
 
 **Table:** View the seller records for the selected Regions, check how many
