@@ -1,0 +1,19 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python-generated files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Credentials and local settings
+.streamlit/secrets.toml
+.env
+.vscode/
+
+# OS-generated files
+Thumbs.db
+.DS_Store
+
